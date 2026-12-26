@@ -23,6 +23,7 @@ A curated portfolio of sanitized application security research, vulnerability an
 | Cross-user trip ownership reassignment | IDOR / Broken Access Control | Duplicate; unresolved in platform record |
 | Restricted-feature profile data exposed through APIs | Broken Access Control | Duplicate |
 | Private content exposed through shareable links | Access Control | Duplicate |
+| Cross-account playlist metadata exposure through identifier manipulation | IDOR / Broken Access Control | Bounty awarded |
 | Messaging after leaving a conversation | Business Logic / Broken Access Control | Duplicate |
 | Conversation context restriction bypass by request replay | AI Application Security | Duplicate |
 | [Reusable OTPs after successful verification](web-security/authentication/reusable-otp-after-verification.md) | Authentication / OTP replay | Bounty awarded |

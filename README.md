@@ -55,3 +55,9 @@ Application Security Researcher | Bug Bounty Hunter
 Focused on manual and automated security testing across web, API, and Android applications, combining hands-on vulnerability analysis with automation to assess authorization boundaries, application behavior, and security weaknesses.
 
 [GitHub Profile](https://github.com/saifvrs)
+
+## Additional Resources
+
+- [Application Security Testing Methodology](methodology/README.md)
+- [Vulnerability Reporting Standard](methodology/reporting/README.md)
+- [Portfolio Website Source](portfolio-website/README.md)

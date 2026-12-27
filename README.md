@@ -2,18 +2,15 @@
 
 A curated portfolio of sanitized application security research, vulnerability analysis, and reproducible security testing notes.
 
-**Research focus:** Web application security · API security · Android application security · Broken access control · IDOR · Authentication and authorization · Business logic · AI application security
+**Research focus:** Web · API · Android · Authentication · Authorization · IDOR · Business Logic · AI Application Security
 
 ## Research Areas
 
 | Area | Coverage |
 |---|---|
-| [Web Security](web-security/README.md) | Authentication, API authorization, and access-control testing |
-| [Android Security](android-security/README.md) | Mobile application security research, testing workflow, and [report template](android-security/report-template.md) |
-| [Broken Access Control](web-security/broken-access-control/README.md) | Authorization boundaries and unintended access |
-| [IDOR](web-security/broken-access-control/idor/README.md) | Object-level authorization and cross-user access |
-| [Business Logic](web-security/broken-access-control/business-logic/README.md) | Workflow and state-transition enforcement |
-| [AI Application Security](ai-application-security/README.md) | Context boundaries and application-level AI controls |
+| [Web Security](web-security/README.md) | Authentication, API security, access control, business logic, and AI application security |
+| [Android Security](android-security/README.md) | Mobile application testing, reverse engineering, and [report template](android-security/report-template.md) |
+| [Methodology & Resources](resources/methodology/README.md) | Testing methodology, reporting standards, and portfolio website source |
 
 ## Selected Research
 
@@ -29,22 +26,20 @@ A curated portfolio of sanitized application security research, vulnerability an
 | [Reusable OTPs after successful verification](web-security/authentication/reusable-otp-after-verification.md) | Authentication / OTP replay | Bounty awarded |
 | Session invalidation and account recovery state weaknesses | Authentication / Session management | Duplicate |
 
-## Testing Methodology
+## Testing Approach
 
-1. Understand the intended security boundary and expected behavior.
-2. Identify the relevant application workflow and server-side operation.
-3. Compare normal UI behavior with direct API behavior where appropriate.
-4. For Android testing, inspect app behavior, platform interactions, local data handling, and network communication within the authorized scope.
-5. Validate using controlled accounts and minimal test data.
-6. Record reproducible evidence, impact boundaries, and limitations.
-7. Stop testing once the behavior is sufficiently confirmed.
+- Define the security boundary and expected behavior before testing.
+- Combine manual analysis with controlled automated checks.
+- Validate authorization server-side using controlled test accounts.
+- Reproduce findings with minimal test data and clear evidence.
+- Separate confirmed impact from assumptions and unverified consequences.
 
 ## Responsible Research & Publication
 
 - Target, organization, account, report, and direct URL identifiers are omitted from public write-ups.
 - Secrets, credentials, and user-specific data are excluded.
 - Findings distinguish verified behavior from assumptions and unverified impact.
-- Report outcomes are represented as recorded; duplicate status is not presented as an accepted vulnerability.
+- Report outcomes are represented accurately; duplicate status is not presented as an accepted vulnerability.
 - Published material is sanitized for educational and portfolio purposes.
 
 ## About
@@ -55,9 +50,3 @@ Application Security Researcher | Bug Bounty Hunter
 Focused on manual and automated security testing across web, API, and Android applications, combining hands-on vulnerability analysis with automation to assess authorization boundaries, application behavior, and security weaknesses.
 
 [GitHub Profile](https://github.com/saifvrs)
-
-## Additional Resources
-
-- [Application Security Testing Methodology](methodology/README.md)
-- [Vulnerability Reporting Standard](methodology/reporting/README.md)
-- [Portfolio Website Source](portfolio-website/README.md)
